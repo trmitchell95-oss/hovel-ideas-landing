@@ -2,5 +2,10 @@
   "schema": 1,
   "school": "Roy Roberts Elementary",
   "sourceUrl": "https://lubbockisd.nutrislice.com/menu/roberts-elementary-school/lunch",
-  "days": {}
+  "days": {
+    "2026-12-18": {
+      "status": "no-school",
+      "entrees": []
+    }
+  }
 }
